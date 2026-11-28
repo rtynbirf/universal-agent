@@ -12,7 +12,7 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/revo-page.svg" width="100%" alt="РЕВО-паспорт страницы universal-agent: строение файлов, лексикон, числа — по фактическому контенту" />
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/revo-page.svg" width="100%" alt="РЕВО-паспорт страницы universal-agent в каноне ORNAMENTAL MYTHO-REALISM:  universal-agent: строение файлов, лексикон, числа — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
