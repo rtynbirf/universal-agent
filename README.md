@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/banner.png" alt="universal-agent — Один целостный мозг-агент на одной LLM" width="100%">
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/repo-muse.svg" width="100%" alt="Муза universal-agent: мастерская РУКА ЛЕОНАРДО, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -12,13 +8,23 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/revo-page.svg" width="100%" alt="РЕВО-паспорт страницы universal-agent в каноне ORNAMENTAL MYTHO-REALISM:  universal-agent: строение файлов, лексикон, числа — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы universal-agent №58 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 58 | 7 | 77 | 2026-11-28 | 1 |
+| 58 | 7 | 78 | 2026-11-28 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# universal-agent
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/universal-agent@main/banner.png" alt="universal-agent — Один целостный мозг-агент на одной LLM" width="100%">
+</div>
+
+
+
+
 
 
 
