@@ -7,7 +7,11 @@
 Куётся СТРОГО из фактов страницы: файлы, папки, коммиты, лексикон README, топики.
 Один исходник: песочница правит CFG атрибутом, автопилот в репо несёт свой CFG.
 Только stdlib — работает в GitHub Actions."""
-import hashlib, json, os, re, subprocess
+import hashlib
+import json
+import os
+import re
+import subprocess
 
 try:
     CFG = json.loads(r'''{"name": "universal-agent", "num": 58, "school": "РУКА ЛЕОНАРДО", "desc": "UniversalAgent (TsUA) - single-brain holistic agent: one LLM core, closed perception-action loop, four-layer memory, sandboxed tools. Pure stdlib.", "topics": ["agent", "ai-agent", "architecture", "autonomous-agents", "llm", "python"], "releases": 0, "palette": {"bg": "#171512", "bg2": "#232017", "ink": "#F2E9D4", "gold": "#D4AF37", "gold2": "#E8C868", "dim": "#A99E82", "accent": "#B03A2A"}}''')
@@ -35,7 +39,8 @@ def wrap2(text, width=94):
         if len(cur) + len(w) + 1 <= width:
             cur = (cur + " " + w).strip()
         else:
-            lines.append(cur); cur = w
+            lines.append(cur)
+            cur = w
         if len(lines) == 2:
             break
     if cur and len(lines) < 2:
@@ -85,7 +90,8 @@ def hatch(sid, color, w=0.5, gap=4.2, ang=45):
 
 def lattice(pal, W, H, step=64, ink=None, node=None):
     """Орнаментальная геометрическая решётка Сецессиона: тонкая сетка + узлы-квадраты."""
-    ink = ink or pal["gold"]; node = node or pal["gold2"]
+    ink = ink or pal["gold"]
+    node = node or pal["gold2"]
     out = [f'<g stroke="{ink}" stroke-width="0.45" opacity="0.30">']
     for x in range(step, W, step):
         out.append(f'<line x1="{x}" y1="14" x2="{x}" y2="{H-14}"/>')
@@ -202,7 +208,7 @@ def build_svg(facts):
     e.append(f'<text x="34" y="{146:.0f}" font-family="{SERIF}" font-size="{fs:.1f}" fill="{ink}" letter-spacing="4">{esc(nm)}</text>')
     e.append(f'<line x1="34" y1="172" x2="700" y2="172" stroke="{gold}" stroke-width="1" opacity="0.85"/>')
     lines = wrap2(facts.get("desc") or CFG.get("desc") or "", 90)
-    for i, ln in enumerate([l for l in lines if l][:2]):
+    for i, ln in enumerate([x for x in lines if x][:2]):
         e.append(f'<text x="34" y="{200+i*21}" font-family="{MONO}" font-size="12.5" fill="{dim}" letter-spacing="0.3">{esc(ln)}</text>')
     # лексикон в рамках-лапках
     lx = facts.get("lexicon") or []
