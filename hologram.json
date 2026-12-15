@@ -1,23 +1,23 @@
 {
  "hologram": 1,
- "root": "4bcb8a068871f9158f688c6941bf4b381477a19c0c45283c73811c92000edb94",
- "n": 79,
- "storage": 74,
+ "root": "d9bca7bea2eeb96d62fcc76fd7396d876147a983a06730569e044dec59eb7bdc",
+ "n": 91,
+ "storage": 86,
  "r": 3,
  "self": {
   "name": "universal-agent",
-  "desc": "UniversalAgent (TsUA) - single-brain holistic agent: one LLM core, closed perception-action loop, four-layer memory, sandboxed tools. Pure stdlib.",
+  "desc": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения.",
   "lang": "Python",
   "cluster": "AGENTS"
  },
  "index": [
   {
    "name": ".github",
-   "hash": "349a71a6570f9a86946311fa1e8685b94300d0f807b8da6e2ddec429f1307165"
+   "hash": "19954307b3c20780f38e099295a19b0a430cdb15bbaf261e2fc3c88f059d30aa"
   },
   {
    "name": "H-PE11-PHOENIX",
-   "hash": "870ad1fb751b8b663497ed4722dbcd46f80b14dff4c606aa208e41d7904a700d"
+   "hash": "915e31ff7fe143c77324c3b88bbe473ef03cb219bfc46d931d66cd09e3b3828f"
   },
   {
    "name": "POLYMATH-ATLAS-GESTALT-CANON",
@@ -56,6 +56,10 @@
    "hash": "00bf7a48c328bf939c5ec37f413b7ef4ab7a23f8618e57bd916cdc57ece83942"
   },
   {
+   "name": "disciplina-myshleniya",
+   "hash": "2d3858a849da7f214351aee4a280d07c076d3339a8296465aaeb1dc36c2bb4ba"
+  },
+  {
    "name": "dogovor",
    "hash": "8a6dd9dbaf6739777e4b216a9ddb4ea20d501c32ccff03c44be917db7e7a92ac"
   },
@@ -92,12 +96,20 @@
    "hash": "750ab23a4fc0f56ca89707239f474bc1a96897f029480948e42d2afc285d33dc"
   },
   {
+   "name": "factum",
+   "hash": "55ac6ab01aec8527e6da29fc16c832fb11a3a6b1d8a7d45b785aa438612f9d6a"
+  },
+  {
    "name": "fond-host",
    "hash": "867d6c9d8784f8a304d1b96c0ead4de69880be20137f27debf82d2cf39af1a5c"
   },
   {
    "name": "free-man",
    "hash": "1a4781b6d50aaa74d06be8b6ff61ff34911c288c1881e59b86cd9b4cfd70be2a"
+  },
+  {
+   "name": "genesis-v05",
+   "hash": "81ecdd9e50009e532a5452464def3a287be43b04687abb35b8c71e1260710009"
   },
   {
    "name": "github-doctrine",
@@ -117,11 +129,15 @@
   },
   {
    "name": "hologram",
-   "hash": "0f949366ccd47c33a83fa4541208e5d5a0ce9151729aef754eaa57fbfe81066f"
+   "hash": "c76228265c4603385638b895280c578c34fb2f75ebeb05de712c661355f39871"
   },
   {
    "name": "index",
    "hash": "10fe1d26ed92e1d2ae38c8bea3cb33af6dcebc6f0688e2361a0b5276af79b50d"
+  },
+  {
+   "name": "inv-automat",
+   "hash": "cc4e8609a9cddadc718c76dcbf2cd28e427821c6453b4ca6df50bf99d385aef1"
   },
   {
    "name": "invariant-manifest",
@@ -129,7 +145,7 @@
   },
   {
    "name": "karaoke-dream",
-   "hash": "50394affadfef6882d31ffbb7febe3621a8e5a3897eb6fd22146055410ef1796"
+   "hash": "7f4a7cec3766a8f832450f723f9cf005cd691f9c71f1c2ee90d7691d3b0a227f"
   },
   {
    "name": "karta",
@@ -152,6 +168,10 @@
    "hash": "3d926ab6bae3e67e934cac324ca26c8f7f2f5713fce07bb58dee394d86157b59"
   },
   {
+   "name": "lex-domus",
+   "hash": "4926b3b240cb5aa835ed45b5604837752c20aee103f506d8189c633e49560608"
+  },
+  {
    "name": "lex-naturae",
    "hash": "d9a4220807d9784b7accefe55fbd64922b0c9d73b947bc44c77eafb6e4b60b89"
   },
@@ -168,8 +188,28 @@
    "hash": "45ce8d2f592c9021f47dce13600da787b425f2ee8f02ddf06e44b8274ef0d666"
   },
   {
+   "name": "meta",
+   "hash": "1e163238e142834813886b25a7592c670cb178c532b4554c4d12b92473863d92"
+  },
+  {
+   "name": "meta-layer-kit",
+   "hash": "4184a0823df2693134f4b35f4baa6bc9d29743acfc88d1338d0a7ebbf2141cb2"
+  },
+  {
+   "name": "mirror-vault",
+   "hash": "0db21dd53ea5a74ad1fd34e7b367c1509f60a03f7e37c0150601fd41b407c38c"
+  },
+  {
+   "name": "nemoy-svidetel",
+   "hash": "8ca4ba1fd073529d4c94154c584e4f667048170f149bfc1a27882ae9ba1f4295"
+  },
+  {
    "name": "neutral-browser",
    "hash": "b0de5f29c3fa7c8120dc175e44bfa1376841f0e5bcfeaa60feaa768084365b26"
+  },
+  {
+   "name": "noosetka",
+   "hash": "7f57acda311e82eefd6cc974d6a52f74438a1e675711a7c0f57a46ee1f4cda13"
   },
   {
    "name": "nous",
@@ -178,6 +218,10 @@
   {
    "name": "os-forge",
    "hash": "a0f0c7b3ed53edb309ca692c0d9b293a0ef5d6ad185f41cc3d0376d6331c805e"
+  },
+  {
+   "name": "phoenix-engine",
+   "hash": "ae9237653fd67bd86e1b549dcb7c555e031d022d0750bf9db6d281f584746495"
   },
   {
    "name": "polimat-hub",
@@ -197,7 +241,7 @@
   },
   {
    "name": "polymath-atlas-v107",
-   "hash": "5b8f1ef14a195c50b713d0605b07231d015942de8c6be4b674cb70c1033bc3ed"
+   "hash": "9e2c5605dacf55b2fd68acc741b2f01434f7d26cafa7caf7bfc6230c21f55d6d"
   },
   {
    "name": "polymath-core",
@@ -257,7 +301,7 @@
   },
   {
    "name": "rtynbirf.github.io",
-   "hash": "d273d2c45a682faa2b5eae66eb22f98d4405c643768c6c8b8014eddc1bb0b464"
+   "hash": "8079125853056481779392dd5692004e6fd7e251eb8ca58d4b9db25211dc7938"
   },
   {
    "name": "rumu",
@@ -273,7 +317,7 @@
   },
   {
    "name": "ruvson-lyrics",
-   "hash": "ddeca7cfed5320981e6bf0087740dc056c36da009d72433a605af532cab82fd4"
+   "hash": "53ffbad30e64dc4e749cd3888d82fd99a6d0ff057955e8018b88e39db283ebe6"
   },
   {
    "name": "ruvson-rse2",
@@ -281,7 +325,7 @@
   },
   {
    "name": "singulyar",
-   "hash": "b04e18c55171659f094d9e410ff899bfd027a966f8eec1f051800a447990ae87"
+   "hash": "eae02cac35bd00a2cf15aca1b6b23ae9581e00672ae9d5339908ceb95fd472c5"
   },
   {
    "name": "singulyar-a0-audit",
@@ -290,6 +334,10 @@
   {
    "name": "singulyar-llm",
    "hash": "459de4126c0b9d0ea6c5687799441e0610c09589a02659b24697520a06d3e29e"
+  },
+  {
+   "name": "svobodny-dom",
+   "hash": "880245e75cfdc2be391c6b635cbcff76cdaa650785d7d2e813eec9047f24150b"
   },
   {
    "name": "task-graph-propagator",
@@ -309,7 +357,7 @@
   },
   {
    "name": "universal-agent",
-   "hash": "39de7a4df9fd4c0d968fcfa7c332de5a32a549dd76519e15efd9092ced8feb14"
+   "hash": "0a655e7ecc66f2d28e540e7b90b6ba599045a02b835eb40bfec1c36aabe7f42e"
   },
   {
    "name": "voice-atlas-llm",
@@ -332,6 +380,12 @@
   {
    "name": "free-man",
    "desc": "FREE MAN 0.2.2 — browser autonomy for Chrome MV3. 108 tracker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry.",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "inv-automat",
+   "desc": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
    "lang": "Python",
    "cluster": ""
   },
