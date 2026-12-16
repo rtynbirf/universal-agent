@@ -12,6 +12,7 @@ import json
 import os
 import re
 import subprocess
+import urllib.request  # release-canon: истина РЕЛИЗОВ
 
 try:
     CFG = json.loads(r'''{"name": "universal-agent", "num": 58, "school": "РУКА ЛЕОНАРДО", "desc": "UniversalAgent (TsUA) - single-brain holistic agent: one LLM core, closed perception-action loop, four-layer memory, sandboxed tools. Pure stdlib.", "topics": ["agent", "ai-agent", "architecture", "autonomous-agents", "llm", "python"], "releases": 0, "palette": {"bg": "#171512", "bg2": "#232017", "ink": "#F2E9D4", "gold": "#D4AF37", "gold2": "#E8C868", "dim": "#A99E82", "accent": "#B03A2A"}}''')
@@ -29,7 +30,6 @@ STOP = {"полимат", "полимата", "кузня", "кузни", "revo"
         "страницы", "which", "their", "there", "about", "сайте", "проекта", "проект"}
 
 
-import json, os, re, subprocess, urllib.request  # release-canon: истина РЕЛИЗОВ
 
 
 def measure_releases():
