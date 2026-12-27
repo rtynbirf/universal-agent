@@ -1,8 +1,8 @@
 {
  "hologram": 1,
- "root": "1eee5e987ca6a308e7b724ca36590c1bfbe561016963368ed3dee37a2595f4af",
- "n": 92,
- "storage": 87,
+ "root": "912eea69f15be7dd76f5946ffb2f32357b16962826951a26589238f6d5648f25",
+ "n": 93,
+ "storage": 88,
  "r": 3,
  "self": {
   "name": "universal-agent",
@@ -272,6 +272,10 @@
    "hash": "4c39d20bd6af837f71ac1781123d23225978922ff387c86e0766ba3b835091df"
   },
   {
+   "name": "protochelovek",
+   "hash": "d79ce9615b78db543268c5f5c2e7ddc6b7beb4a17daef39eb3bd5f210988e079"
+  },
+  {
    "name": "red-thread-debt-audit",
    "hash": "738246536bc3708b974314056ab9c13659ece7cb2796376b438214717f74cf8f"
   },
@@ -402,6 +406,12 @@
   {
    "name": "polymath-atlas",
    "desc": "Operational System Atlas - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "protochelovek",
+   "desc": "Проточеловек — корпус, синтез, аудит",
    "lang": "Python",
    "cluster": ""
   },
